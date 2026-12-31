@@ -8,5 +8,4 @@ Bộ cài của phần mềm nén, gộp và tách PDF ngay trên máy tính. Fi
 
 Compress, merge and split PDF files offline on Windows and macOS. This repository hosts the installers and the product website (GitHub Pages, served from the root of the default branch).
 
-Repo này cũng chứa trang và bộ cài của bộ gõ ViGo: https://digibox.ap.vn/vigo/ (thư mục `vigo/`, release có tag `vigo-v*`).
-Khi tạo release cho ViGo, đừng đánh dấu "latest", để liên kết tải bản mới nhất ở trên vẫn trỏ tới PDF Compressor Pro.
+Repo này cũng chứa trang và bộ cài của bộ gõ ViGo: https://digibox.ap.vn/vigo/ (trang ở `vigo/index.html`, bộ cài và mã nguồn GPL-3.0 ở `vigo/download/`).
